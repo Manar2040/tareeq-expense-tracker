@@ -1,0 +1,6 @@
+.env
+expenses.db
+pycache/
+*.pyc
+.venv/
+venv/
